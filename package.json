@@ -1,0 +1,30 @@
+{
+  "name": "haiku-commit",
+  "version": "1.0.0",
+  "description": "Generate poetic commit messages in haiku form (5-7-5 syllables) from your git diff",
+  "main": "dist/index.js",
+  "bin": {
+    "haiku-commit": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["git", "commit", "haiku", "poetry", "cli", "developer-tools"],
+  "author": "GAMBLEG",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "clipboardy": "^2.3.0",
+    "commander": "^12.0.0",
+    "inquirer": "^8.2.6",
+    "syllable": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
